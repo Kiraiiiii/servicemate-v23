@@ -1,0 +1,84 @@
+[
+  {
+    "keywords": [
+      "documents",
+      "document",
+      "licence",
+      "license",
+      "id"
+    ],
+    "answer": "You need a valid driving licence, a government photo ID and a credit or debit card in the renter's name."
+  },
+  {
+    "keywords": [
+      "fuel",
+      "petrol",
+      "diesel",
+      "tank"
+    ],
+    "answer": "Cars are given with a full tank and should be returned full; otherwise fuel is charged at cost."
+  },
+  {
+    "keywords": [
+      "deposit",
+      "security"
+    ],
+    "answer": "A refundable security deposit is blocked on your card at pick-up and released within 7 days of return."
+  },
+  {
+    "keywords": [
+      "age",
+      "old",
+      "minimum",
+      "years"
+    ],
+    "answer": "Drivers must be at least 21 years old and have held a licence for one year."
+  },
+  {
+    "keywords": [
+      "timing",
+      "hours",
+      "open",
+      "time"
+    ],
+    "answer": "Pick-up and return are possible between 7 AM and 10 PM at all our branches."
+  },
+  {
+    "keywords": [
+      "city",
+      "cities",
+      "where",
+      "locations",
+      "location",
+      "operate",
+      "branches",
+      "branch",
+      "state",
+      "states",
+      "operating",
+      "serve",
+      "cover",
+      "near",
+      "tamilnadu",
+      "tamil",
+      "nadu",
+      "karnataka",
+      "maharashtra",
+      "india"
+    ],
+    "answer": "We currently operate in Chennai, Bengaluru and Pune, with pick-up at our city branches."
+  },
+  {
+    "keywords": [
+      "discount",
+      "discounts",
+      "offer",
+      "offers",
+      "coupon",
+      "promo",
+      "cheaper",
+      "deal"
+    ],
+    "answer": "The prices I quote are the final rental prices; I can't apply discounts in chat. If you'd like something cheaper, I can show the lowest-priced cars for your dates."
+  }
+]
