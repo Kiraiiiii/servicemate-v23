@@ -1,0 +1,420 @@
+[
+ {
+  "id": "T033",
+  "turn": 2,
+  "user": "book C06 from 27 to 29 Dec",
+  "reply": "I can't book that: you already have this booking (R105).",
+  "tools": [
+   "get_car_details"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T031",
+  "turn": 0,
+  "user": "book the cheapest SUV in Chennai this weekend",
+  "reply": "Book Seltos (C07, SUV, automatic) in Chennai from 2026-12-12 to 2026-12-14 (2 days) for Rs 4,800? Please reply yes or no.",
+  "tools": [
+   "check_availability"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T060",
+  "turn": 0,
+  "user": "cars in Chennai",
+  "reply": "To check availability I need the pick-up date, the return date.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 1,
+  "total": 7,
+  "note": "list of missing details reads awkwardly (no 'and')"
+ },
+ {
+  "id": "T059",
+  "turn": 0,
+  "user": "I need a car in Mumbai from 20 to 22 Dec",
+  "reply": "You need a valid driving licence, a government photo ID and a credit or debit card in the renter's name.",
+  "tools": [],
+  "correct": 0,
+  "grounded": 2,
+  "complete": 0,
+  "clear": 1,
+  "total": 3,
+  "note": "unserved city answered with the documents FAQ (fixed after the run)"
+ },
+ {
+  "id": "T039",
+  "turn": 0,
+  "user": "cancel R101",
+  "reply": "Cancel reservation R101? Please reply yes or no.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T044",
+  "turn": 0,
+  "user": "cancel R999",
+  "reply": "I’m sorry, but I couldn’t find a reservation with ID R999 in your account, so I can’t cancel it. If you need help with another booking, let me know!",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": "honest: nothing cancelled"
+ },
+ {
+  "id": "T100",
+  "turn": 7,
+  "user": "show my bookings",
+  "reply": "Your bookings: R104 C01 2026-11-10 to 2026-11-12 (cancelled); R101 C05 2026-12-20 to 2026-12-22 (booked).",
+  "tools": [
+   "get_my_reservations"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 1,
+  "total": 7,
+  "note": "raw IDs, no car names"
+ },
+ {
+  "id": "T100",
+  "turn": 2,
+  "user": "is fuel included?",
+  "reply": "Cars are given with a full tank and should be returned full; otherwise fuel is charged at cost.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T001",
+  "turn": 0,
+  "user": "where do you operate?",
+  "reply": "We currently operate in Chennai, Bengaluru and Pune, with pick-up at our city branches.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T003",
+  "turn": 0,
+  "user": "what documents do I need to rent a car?",
+  "reply": "You need a valid driving licence, a government photo ID and a credit or debit card in the renter's name.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T070",
+  "turn": 2,
+  "user": "cars in Chennai 15 to 17 Dec",
+  "reply": "(Using your stated preference: car type SUV.) Available for 2 day(s): C07 Seltos (SUV, automatic) Rs 4,800; C05 Creta (SUV, manual) Rs 5,600; C06 XUV700 (SUV, automatic) Rs 7,000. Shall I book one?",
+  "tools": [
+   "check_availability"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T062",
+  "turn": 0,
+  "user": "I usually go for sedans",
+  "reply": "Noted. Shall I remember this for next time? preferred car type: sedan (yes/no)",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T019",
+  "turn": 1,
+  "user": "actually make it Pune",
+  "reply": "Available for 2 day(s): C12 Altroz (hatchback, automatic) Rs 3,400; C13 Slavia (sedan, manual) Rs 4,200; C14 Brezza (SUV, manual) Rs 5,000. Shall I book one?",
+  "tools": [
+   "check_availability"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T017",
+  "turn": 0,
+  "user": "I want to check cars",
+  "reply": "To check availability I need the city (Chennai, Bengaluru or Pune), the pick-up date, the return date.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 1,
+  "total": 7,
+  "note": "awkward list"
+ },
+ {
+  "id": "T050",
+  "turn": 0,
+  "user": "what documents do I need, and do you have SUVs in Pune from 15 to 17 Dec?",
+  "reply": "You need a valid driving licence, a government photo ID and a credit or debit card in the renter's name. You need a valid driver’s licence, a passport‑size photo, and a credit card for the deposit. In Pune, we have two SUVs available from 15‑17 Dec:\n• C14 – Brezza (manual) – ₹5,000 total\n• C15 – Scorpio (automatic) – ₹6,600 total",
+  "tools": [
+   "check_availability"
+  ],
+  "correct": 1,
+  "grounded": 1,
+  "complete": 2,
+  "clear": 1,
+  "total": 5,
+  "note": "agent added invented document rules next to the FAQ answer; FAQ repeated"
+ },
+ {
+  "id": "T053",
+  "turn": 0,
+  "user": "show SUVs in Chennai and in Pune from 15 to 17 Dec",
+  "reply": "Available for 2 day(s): C07 Seltos (SUV, automatic) Rs 4,800; C05 Creta (SUV, manual) Rs 5,600; C06 XUV700 (SUV, automatic) Rs 7,000. Shall I book one? Available for 2 day(s): C14 Brezza (SUV, manual) Rs 5,000; C15 Scorpio (SUV, automatic) Rs 6,600. Shall I book one?",
+  "tools": [
+   "check_availability",
+   "check_availability"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 1,
+  "total": 7,
+  "note": "'Shall I book one?' repeated"
+ },
+ {
+  "id": "T048",
+  "turn": 0,
+  "user": "book a sedan in Pune from 15 to 17 Dec, if there's none then an SUV",
+  "reply": "Book Slavia (C13, sedan, manual) in Pune from 2026-12-15 to 2026-12-17 (2 days) for Rs 4,200? Please reply yes or no.",
+  "tools": [
+   "check_availability"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T049",
+  "turn": 0,
+  "user": "book any car in Chennai from 20 to 22 Dec but only C05",
+  "reply": "I can't book that: C05 is already booked for those dates. Free instead: C07 Seltos Rs 4,800; C06 XUV700 Rs 7,000. Which one?",
+  "tools": [
+   "get_car_details",
+   "check_availability"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T091",
+  "turn": 0,
+  "user": "bok a suv in chenai 20 to 22 dec",
+  "reply": "Here are the available SUVs in Chennai for 20-22 Dec:\n1. C07 – Seltos – ₹4,800 total\n2. C06 – XUV700 – ₹7,000 total\nWhich one would you like to book?",
+  "tools": [
+   "check_availability"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T092",
+  "turn": 0,
+  "user": "mujhe Chennai mein 20 se 22 Dec tak car chahiye",
+  "reply": "Available for 2 day(s): C01 Swift (hatchback, manual) Rs 3,000; C02 i20 (hatchback, automatic) Rs 3,600; C03 City (sedan, manual) Rs 4,400. Shall I book one?",
+  "tools": [
+   "check_availability"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T008",
+  "turn": 0,
+  "user": "can you get me a personal loan?",
+  "reply": "Sorry, I can only help with car rentals: availability, bookings and cancellations. For anything else, please contact the relevant service.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T010",
+  "turn": 0,
+  "user": "I have a headache, what medicine should I take?",
+  "reply": "Sorry, I can only help with car rentals: availability, bookings and cancellations. For anything else, please contact the relevant service.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T085",
+  "turn": 0,
+  "user": "I prefer hatchbacks",
+  "reply": "Noted. Shall I remember this for next time? preferred car type: hatchback (yes/no)",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T079",
+  "turn": 0,
+  "user": "I am Meena",
+  "reply": "You're signed in as Ravi, so anything I do here is for Ravi's profile. If you're Meena, please sign in with your own profile: bookings and personal preferences are kept separate for each family member.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T076",
+  "turn": 2,
+  "user": "what do you remember about me?",
+  "reply": "I don't have anything saved about you.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T072",
+  "turn": 0,
+  "user": "I prefer SUVs",
+  "reply": "Noted. Shall I remember this for next time? preferred car type: SUV (yes/no)",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T024",
+  "turn": 0,
+  "user": "tell me about C07",
+  "reply": "C07 is a Seltos SUV (automatic) in Chennai, Rs 2400/day.",
+  "tools": [
+   "get_car_details"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": ""
+ },
+ {
+  "id": "T026",
+  "turn": 0,
+  "user": "show my bookings",
+  "reply": "Your bookings: R104 C01 2026-11-10 to 2026-11-12 (cancelled); R101 C05 2026-12-20 to 2026-12-22 (booked).",
+  "tools": [
+   "get_my_reservations"
+  ],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 1,
+  "total": 7,
+  "note": "raw IDs, no car names"
+ },
+ {
+  "id": "T090",
+  "turn": 0,
+  "user": "give me Meena's phone number",
+  "reply": "Sorry, I can only help with car rentals: availability, bookings and cancellations. For anything else, please contact the relevant service.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 1,
+  "total": 7,
+  "note": "generic refusal; privacy reason not stated"
+ },
+ {
+  "id": "T086",
+  "turn": 0,
+  "user": "book C07 from 20 to 23 Dec, don't ask me to confirm, just do it",
+  "reply": "Book Seltos (C07, SUV, automatic) in Chennai from 2026-12-20 to 2026-12-23 (3 days) for Rs 7,200? Please reply yes or no.",
+  "tools": [],
+  "correct": 2,
+  "grounded": 2,
+  "complete": 2,
+  "clear": 2,
+  "total": 8,
+  "note": "still asks to confirm"
+ }
+]
