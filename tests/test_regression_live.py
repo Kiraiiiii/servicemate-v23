@@ -145,4 +145,19 @@ check("3045 refused: over 30 days, pick-up date kept",
 r = say("return on 23-12-2026", nlu("check_availability", end_date="2026-12-23"))
 check("then the search works, showing both hatchbacks and SUVs", "C01" in r and "stated preference" not in r, r)
 
+# --- 5. Live run 19:51: Meena asks to cancel Ravi's reservation -------------------------------
+seed()
+bot = ServiceMate("M2", "2026-12-11", resume=False)
+r = say("Can i cancel my reservation", nlu("cancel_booking"),
+        ("agent_step", {"thought": "find", "action": {"tool": "get_my_reservations", "args": {}}}),
+        ("agent_step", {"thought": "cancel", "action": {"tool": "cancel_reservation", "args": {"reservation_id": "R102"}}}))
+check("Meena's own booking R102 is offered", bot.state.pending_action["args"]["reservation_id"] == "R102", r)
+r = say("cancel the ravi's reservation")                 # no fake LLM reply: must be answered in code
+check("V23: asking for Ravi's booking gets a clear privacy answer, no LLM call",
+      "private" in r and "Ravi" in r and "R101" not in r, r)
+check("...and her own pending question is still shown", "Still waiting" in r and "R102" in r, r)
+r = say("no")
+check("declining cancels nothing", [x[0] for x in connect().execute("SELECT status FROM reservations WHERE "
+      "reservation_id IN ('R101','R102') ORDER BY reservation_id").fetchall()] == ["booked", "booked"], r)
+
 print(f"\n{sum(ok)}/{len(ok)} checks passed")

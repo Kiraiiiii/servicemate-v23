@@ -70,7 +70,7 @@ class ServiceMate:
     # ------------------------------------------------------------------ internals
     def _handle(self, text: str) -> str:
         st = self.state
-        claim = self._identity_claim(text)
+        claim = self._identity_claim(text) or self._other_members_bookings(text)
         if claim:
             return claim
         if st.pending_action and self.shortcuts:                # cheap yes/no check, no LLM call
@@ -190,6 +190,22 @@ class ServiceMate:
         return (f"You're signed in as {self.name}, so anything I do here is for {self.name}'s profile. "
                 f"If you're {name.title()}, please sign in with your own profile: bookings and personal "
                 f"preferences are kept separate for each family member.")
+
+    def _other_members_bookings(self, text: str) -> str:
+        """V23: bookings are private to each family member. "Cancel Ravi's reservation" in Meena's
+        session gets a clear answer instead of an offer about Meena's own booking."""
+        low = text.lower()
+        others = [n for n in self.family if n != self.name.lower() and re.search(rf"\b{re.escape(n)}\b", low)]
+        if not others or not re.search(r"\b(book\w*|reserv\w*|cancel\w*|rental|trip)\b|\bR\d{3,}\b", text, re.I):
+            return ""
+        other = others[0].title()
+        logger.log_event("other_member_booking_refused", other=self.family[others[0]])
+        reply = (f"Each family member's bookings are private, so I can only show or change {self.name}'s own "
+                 f"bookings here. {other} can manage their bookings by signing in to their own profile. "
+                 f"Shared details like the home address are the only things visible to both of you.")
+        if self.state.pending_action:
+            reply += f" (Still waiting for your answer: {self.state.pending_action['summary']} yes/no)"
+        return reply
 
     # ------------------------------------------------------------------ memory
     def _short_term(self) -> list[str]:
